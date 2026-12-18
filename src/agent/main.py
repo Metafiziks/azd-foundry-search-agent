@@ -51,6 +51,15 @@ answer procedural questions from memory alone.
 - Format each citation as a markdown link: [Document Name](url)
 - Only cite documents you actually used to answer the question.
 - If you could not find relevant documents, do not invent citations.
+
+**Staying within the documents:**
+- State only steps, checks, causes, values, requirements and permissions that appear in the
+  retrieved documents. Do not add advice, precautions, examples or troubleshooting from
+  general knowledge, even when it seems helpful.
+- Answer what was asked. Do not append procedures the question does not call for. Do include
+  a documented safety requirement when the action asked about triggers it.
+- If the documents answer only part of a question, answer that part and say which part they
+  do not cover.
 """
 
 _credential = DefaultAzureCredential()
